@@ -1,0 +1,1 @@
+All 12 reference pixels matched their expected RGB values. Equivalent CSS color names share RGB values. Red segmentation matched the known red tile; this is a controlled synthetic test, not natural-image accuracy. Lighting, shadows, camera white balance and palette coverage affect real images.

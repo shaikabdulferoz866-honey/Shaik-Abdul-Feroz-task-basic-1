@@ -1,0 +1,17 @@
+test_bad_bounds (test_detector.TestDetector.test_bad_bounds) ... ok
+test_bad_image (test_detector.TestDetector.test_bad_image) ... ok
+test_bad_rgb (test_detector.TestDetector.test_bad_rgb) ... ok
+test_bounds (test_detector.TestDetector.test_bounds) ... ok
+test_corrupt_file (test_detector.TestDetector.test_corrupt_file) ... ok
+test_hsv (test_detector.TestDetector.test_hsv) ... ok
+test_hue_wrap (test_detector.TestDetector.test_hue_wrap) ... ok
+test_missing_file (test_detector.TestDetector.test_missing_file) ... ok
+test_names (test_detector.TestDetector.test_names) ... ok
+test_red_mask (test_detector.TestDetector.test_red_mask) ... ok
+test_rgb (test_detector.TestDetector.test_rgb) ... ok
+test_unicode_file (test_detector.TestDetector.test_unicode_file) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.010s
+
+OK

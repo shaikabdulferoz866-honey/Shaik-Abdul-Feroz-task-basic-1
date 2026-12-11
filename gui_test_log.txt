@@ -1,0 +1,1 @@
+OpenCV Qt GUI launched in Xvfb. Simulated mouse click selected lime (#00FF00), RGB 0,255,0; HSV 60,255,255. Initial red mask coverage 8.33%. Screenshot visually verified. Physical desktop and interactive slider adjustment not verified.

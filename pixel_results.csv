@@ -1,0 +1,13 @@
+expected,x,y,name,R,G,B,H,S,V,hex,rgb_distance,exact_rgb,exact_palette_match
+red,80,60,red,255,0,0,0,255,255,#FF0000,0.0,True,True
+lime,240,60,lime,0,255,0,60,255,255,#00FF00,0.0,True,True
+blue,400,60,blue,0,0,255,120,255,255,#0000FF,0.0,True,True
+yellow,560,60,yellow,255,255,0,30,255,255,#FFFF00,0.0,True,True
+cyan,80,180,aqua,0,255,255,90,255,255,#00FFFF,0.0,True,True
+magenta,240,180,fuchsia,255,0,255,150,255,255,#FF00FF,0.0,True,True
+orange,400,180,orange,255,165,0,19,255,255,#FFA500,0.0,True,True
+purple,560,180,purple,128,0,128,150,255,128,#800080,0.0,True,True
+black,80,300,black,0,0,0,0,0,0,#000000,0.0,True,True
+white,240,300,white,255,255,255,0,0,255,#FFFFFF,0.0,True,True
+gray,400,300,gray,128,128,128,0,0,128,#808080,0.0,True,True
+navy,560,300,navy,0,0,128,120,255,128,#000080,0.0,True,True

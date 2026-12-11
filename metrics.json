@@ -1,0 +1,13 @@
+{
+  "sample_pixels": 12,
+  "exact_rgb_matches": 12,
+  "exact_palette_matches": 12,
+  "mask_precision": 1.0,
+  "mask_recall": 1.0,
+  "mask_iou": 1.0,
+  "mask_coverage": 0.08333333333333333,
+  "tp": 19200,
+  "fp": 0,
+  "fn": 0,
+  "tn": 211200
+}
